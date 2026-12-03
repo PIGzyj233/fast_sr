@@ -29,6 +29,7 @@ from models import (
     UNetDiscriminatorSN,
     USMSharpener,
     VGG19PerceptualLoss,
+    load_sr_checkpoint,
 )
 
 
@@ -62,8 +63,8 @@ def evaluate_val(model: nn.Module, val_loader: DataLoader, device: torch.device)
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--data_root", type=str, default=r"e:\ai-services\fast_sr\data")
-    parser.add_argument("--init_ckpt", type=str, default=r"e:\ai-services\fast_sr\outputs\stage1\theta_pixel_best.pth")
-    parser.add_argument("--out_dir", type=str, default=r"e:\ai-services\fast_sr\outputs\stage2")
+    parser.add_argument("--init_ckpt", type=str, default=r"e:\ai-services\fast_sr\outputs_folded\stage1\theta_pixel_best.pth")
+    parser.add_argument("--out_dir", type=str, default=r"e:\ai-services\fast_sr\outputs_folded\stage2")
     parser.add_argument("--steps", type=int, default=30_000)
     parser.add_argument("--batch_size", type=int, default=24)
     parser.add_argument("--grad_accum", type=int, default=1)
@@ -74,9 +75,9 @@ def main():
     parser.add_argument("--w_percep", type=float, default=0.1)
     parser.add_argument("--w_gan", type=float, default=0.01)
     parser.add_argument("--usm_weight", type=float, default=0.35)
-    parser.add_argument("--workers", type=int, default=6)
+    parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--val_every", type=int, default=3_000)
-    parser.add_argument("--log_every", type=int, default=300)
+    parser.add_argument("--log_every", type=int, default=1_000)
     parser.add_argument("--real_prob", type=float, default=0.70)
     args = parser.parse_args()
 
@@ -85,10 +86,14 @@ def main():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     torch.backends.cudnn.benchmark = True
 
-    net_g = QuickSRNetMedium15x().to(device, memory_format=torch.channels_last)
-    ckpt = torch.load(args.init_ckpt, map_location="cpu", weights_only=False)
-    sd = ckpt["state_dict"] if isinstance(ckpt, dict) and "state_dict" in ckpt else ckpt
-    net_g.load_state_dict(sd, strict=True)
+    net_g, init_meta = load_sr_checkpoint(args.init_ckpt)
+    net_g = net_g.to(device, memory_format=torch.channels_last)
+    ckpt_meta = {
+        "arch": init_meta.get("arch", "medium"),
+        "channels": init_meta.get("channels", 32),
+        "num_layers": init_meta.get("num_layers", 5),
+        "deploy": init_meta.get("deploy", False),
+    }
     net_g_ema = copy.deepcopy(net_g).eval()
     for p in net_g_ema.parameters():
         p.requires_grad = False
@@ -98,7 +103,7 @@ def main():
     usm = USMSharpener(kernel_size=15, sigma=1.5, weight=args.usm_weight, threshold=10.0 / 255.0).to(device)
     bce = nn.BCEWithLogitsLoss()
 
-    print(f"[Stage 2] Initialized G from {args.init_ckpt}")
+    print(f"[Stage 2] Initialized G (arch={ckpt_meta['arch']}, C={ckpt_meta['channels']}, L={ckpt_meta['num_layers']}) from {args.init_ckpt}")
 
     train_ds = ZZZHybridSRDataset(args.data_root, real_prob=args.real_prob, hr_crop=args.hr_crop, virtual_length=args.steps * args.batch_size * args.grad_accum + args.batch_size * 20)
     val_ds = ZZZValDataset(args.data_root)
@@ -220,8 +225,8 @@ def main():
             val_psnr, val_ssim, val_edge = evaluate_val(net_g_ema, val_loader, device)
             history["val_history"].append({"step": step, "psnr": val_psnr, "ssim": val_ssim, "edge_ratio": val_edge})
             # Save clean generator-only weights (discriminator & VGG completely stripped)
-            torch.save({"step": step, "psnr": val_psnr, "ssim": val_ssim, "edge_ratio": val_edge, "state_dict": net_g_ema.state_dict()}, out_dir / "theta_gan_ema.pth")
-            torch.save({"step": step, "psnr": val_psnr, "ssim": val_ssim, "edge_ratio": val_edge, "state_dict": net_g.state_dict()}, out_dir / "theta_gan_raw.pth")
+            torch.save({**ckpt_meta, "step": step, "psnr": val_psnr, "ssim": val_ssim, "edge_ratio": val_edge, "state_dict": net_g_ema.state_dict()}, out_dir / "theta_gan_ema.pth")
+            torch.save({**ckpt_meta, "step": step, "psnr": val_psnr, "ssim": val_ssim, "edge_ratio": val_edge, "state_dict": net_g.state_dict()}, out_dir / "theta_gan_raw.pth")
             print(
                 f"  >>> [S2 Val EMA step {step}] PSNR={val_psnr:.3f} dB, SSIM={val_ssim:.4f}, EdgeRatio={val_edge:.3f}",
                 flush=True,

@@ -8,6 +8,10 @@ data/
 outputs/eval/*.mp4
 outputs/eval/*.png
 outputs/videos_by_model/
+outputs_folded/eval/*.mp4
+outputs_folded/eval/*.png
+outputs_folded/videos_by_model/
 
 # Redundant latest checkpoint (duplicate of final)
 outputs/stage1/theta_pixel_latest.pth
+outputs_folded/stage1/theta_pixel_latest.pth
