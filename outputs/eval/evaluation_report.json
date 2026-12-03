@@ -1,0 +1,495 @@
+{
+  "metrics": {
+    "test_night_street": {
+      "mid_crf25": {
+        "bicubic": {
+          "frames": 480,
+          "psnr": 30.734,
+          "ssim": 0.9095,
+          "edge_ratio": 0.8584,
+          "temporal_err": 3.582
+        },
+        "aimet_pretrained": {
+          "frames": 480,
+          "psnr": 31.252,
+          "ssim": 0.9071,
+          "edge_ratio": 0.8713,
+          "temporal_err": 3.644
+        },
+        "alpha_0.0": {
+          "frames": 480,
+          "psnr": 32.884,
+          "ssim": 0.929,
+          "edge_ratio": 0.8576,
+          "temporal_err": 3.2019
+        },
+        "alpha_0.2": {
+          "frames": 480,
+          "psnr": 32.889,
+          "ssim": 0.9288,
+          "edge_ratio": 0.8651,
+          "temporal_err": 3.2116
+        },
+        "alpha_0.3": {
+          "frames": 480,
+          "psnr": 32.859,
+          "ssim": 0.9284,
+          "edge_ratio": 0.8701,
+          "temporal_err": 3.2223
+        },
+        "alpha_0.4": {
+          "frames": 480,
+          "psnr": 32.806,
+          "ssim": 0.9277,
+          "edge_ratio": 0.8743,
+          "temporal_err": 3.2377
+        },
+        "alpha_0.5": {
+          "frames": 480,
+          "psnr": 32.733,
+          "ssim": 0.9268,
+          "edge_ratio": 0.88,
+          "temporal_err": 3.2581
+        },
+        "alpha_1.0": {
+          "frames": 480,
+          "psnr": 31.997,
+          "ssim": 0.9158,
+          "edge_ratio": 0.9173,
+          "temporal_err": 3.4744
+        }
+      },
+      "weak_crf30": {
+        "bicubic": {
+          "frames": 480,
+          "psnr": 29.317,
+          "ssim": 0.8794,
+          "edge_ratio": 0.8314,
+          "temporal_err": 4.3816
+        },
+        "aimet_pretrained": {
+          "frames": 480,
+          "psnr": 29.57,
+          "ssim": 0.8754,
+          "edge_ratio": 0.8462,
+          "temporal_err": 4.4582
+        },
+        "alpha_0.0": {
+          "frames": 480,
+          "psnr": 30.82,
+          "ssim": 0.9011,
+          "edge_ratio": 0.8244,
+          "temporal_err": 4.0158
+        },
+        "alpha_0.2": {
+          "frames": 480,
+          "psnr": 30.818,
+          "ssim": 0.9006,
+          "edge_ratio": 0.8313,
+          "temporal_err": 4.027
+        },
+        "alpha_0.3": {
+          "frames": 480,
+          "psnr": 30.798,
+          "ssim": 0.9001,
+          "edge_ratio": 0.8359,
+          "temporal_err": 4.0371
+        },
+        "alpha_0.4": {
+          "frames": 480,
+          "psnr": 30.765,
+          "ssim": 0.8995,
+          "edge_ratio": 0.8398,
+          "temporal_err": 4.0504
+        },
+        "alpha_0.5": {
+          "frames": 480,
+          "psnr": 30.719,
+          "ssim": 0.8986,
+          "edge_ratio": 0.8452,
+          "temporal_err": 4.0678
+        },
+        "alpha_1.0": {
+          "frames": 480,
+          "psnr": 30.256,
+          "ssim": 0.8884,
+          "edge_ratio": 0.881,
+          "temporal_err": 4.2407
+        }
+      }
+    },
+    "test_ui_char": {
+      "mid_crf25": {
+        "bicubic": {
+          "frames": 480,
+          "psnr": 30.743,
+          "ssim": 0.9092,
+          "edge_ratio": 0.8534,
+          "temporal_err": 1.7745
+        },
+        "aimet_pretrained": {
+          "frames": 480,
+          "psnr": 31.461,
+          "ssim": 0.9107,
+          "edge_ratio": 0.8739,
+          "temporal_err": 1.8154
+        },
+        "alpha_0.0": {
+          "frames": 480,
+          "psnr": 32.921,
+          "ssim": 0.9322,
+          "edge_ratio": 0.8805,
+          "temporal_err": 1.6009
+        },
+        "alpha_0.2": {
+          "frames": 480,
+          "psnr": 32.905,
+          "ssim": 0.9319,
+          "edge_ratio": 0.8869,
+          "temporal_err": 1.6077
+        },
+        "alpha_0.3": {
+          "frames": 480,
+          "psnr": 32.861,
+          "ssim": 0.9314,
+          "edge_ratio": 0.8909,
+          "temporal_err": 1.6138
+        },
+        "alpha_0.4": {
+          "frames": 480,
+          "psnr": 32.798,
+          "ssim": 0.9308,
+          "edge_ratio": 0.8944,
+          "temporal_err": 1.6218
+        },
+        "alpha_0.5": {
+          "frames": 480,
+          "psnr": 32.71,
+          "ssim": 0.93,
+          "edge_ratio": 0.8989,
+          "temporal_err": 1.6319
+        },
+        "alpha_1.0": {
+          "frames": 480,
+          "psnr": 31.956,
+          "ssim": 0.9222,
+          "edge_ratio": 0.9259,
+          "temporal_err": 1.7218
+        }
+      },
+      "weak_crf30": {
+        "bicubic": {
+          "frames": 480,
+          "psnr": 29.497,
+          "ssim": 0.8742,
+          "edge_ratio": 0.8233,
+          "temporal_err": 2.1399
+        },
+        "aimet_pretrained": {
+          "frames": 480,
+          "psnr": 29.843,
+          "ssim": 0.872,
+          "edge_ratio": 0.8432,
+          "temporal_err": 2.2032
+        },
+        "alpha_0.0": {
+          "frames": 480,
+          "psnr": 31.126,
+          "ssim": 0.9014,
+          "edge_ratio": 0.8433,
+          "temporal_err": 1.9831
+        },
+        "alpha_0.2": {
+          "frames": 480,
+          "psnr": 31.112,
+          "ssim": 0.9012,
+          "edge_ratio": 0.8493,
+          "temporal_err": 1.9905
+        },
+        "alpha_0.3": {
+          "frames": 480,
+          "psnr": 31.081,
+          "ssim": 0.9008,
+          "edge_ratio": 0.853,
+          "temporal_err": 1.9962
+        },
+        "alpha_0.4": {
+          "frames": 480,
+          "psnr": 31.038,
+          "ssim": 0.9003,
+          "edge_ratio": 0.8563,
+          "temporal_err": 2.0034
+        },
+        "alpha_0.5": {
+          "frames": 480,
+          "psnr": 30.979,
+          "ssim": 0.8995,
+          "edge_ratio": 0.8605,
+          "temporal_err": 2.0125
+        },
+        "alpha_1.0": {
+          "frames": 480,
+          "psnr": 30.469,
+          "ssim": 0.8924,
+          "edge_ratio": 0.8853,
+          "temporal_err": 2.0894
+        }
+      }
+    },
+    "test_combat": {
+      "mid_crf25": {
+        "bicubic": {
+          "frames": 480,
+          "psnr": 29.841,
+          "ssim": 0.9155,
+          "edge_ratio": 0.8702,
+          "temporal_err": 3.1758
+        },
+        "aimet_pretrained": {
+          "frames": 480,
+          "psnr": 30.604,
+          "ssim": 0.9163,
+          "edge_ratio": 0.8869,
+          "temporal_err": 3.2205
+        },
+        "alpha_0.0": {
+          "frames": 480,
+          "psnr": 32.853,
+          "ssim": 0.9375,
+          "edge_ratio": 0.8759,
+          "temporal_err": 2.8512
+        },
+        "alpha_0.2": {
+          "frames": 480,
+          "psnr": 32.861,
+          "ssim": 0.9373,
+          "edge_ratio": 0.8844,
+          "temporal_err": 2.8572
+        },
+        "alpha_0.3": {
+          "frames": 480,
+          "psnr": 32.828,
+          "ssim": 0.9369,
+          "edge_ratio": 0.8893,
+          "temporal_err": 2.8654
+        },
+        "alpha_0.4": {
+          "frames": 480,
+          "psnr": 32.77,
+          "ssim": 0.9362,
+          "edge_ratio": 0.894,
+          "temporal_err": 2.8778
+        },
+        "alpha_0.5": {
+          "frames": 480,
+          "psnr": 32.691,
+          "ssim": 0.9354,
+          "edge_ratio": 0.8997,
+          "temporal_err": 2.894
+        },
+        "alpha_1.0": {
+          "frames": 480,
+          "psnr": 31.918,
+          "ssim": 0.9248,
+          "edge_ratio": 0.9363,
+          "temporal_err": 3.0812
+        }
+      },
+      "weak_crf30": {
+        "bicubic": {
+          "frames": 480,
+          "psnr": 28.727,
+          "ssim": 0.8882,
+          "edge_ratio": 0.8475,
+          "temporal_err": 3.8944
+        },
+        "aimet_pretrained": {
+          "frames": 480,
+          "psnr": 29.178,
+          "ssim": 0.887,
+          "edge_ratio": 0.8653,
+          "temporal_err": 3.9564
+        },
+        "alpha_0.0": {
+          "frames": 480,
+          "psnr": 30.944,
+          "ssim": 0.9123,
+          "edge_ratio": 0.8472,
+          "temporal_err": 3.5776
+        },
+        "alpha_0.2": {
+          "frames": 480,
+          "psnr": 30.947,
+          "ssim": 0.912,
+          "edge_ratio": 0.8551,
+          "temporal_err": 3.5845
+        },
+        "alpha_0.3": {
+          "frames": 480,
+          "psnr": 30.926,
+          "ssim": 0.9115,
+          "edge_ratio": 0.8598,
+          "temporal_err": 3.5917
+        },
+        "alpha_0.4": {
+          "frames": 480,
+          "psnr": 30.889,
+          "ssim": 0.9109,
+          "edge_ratio": 0.8642,
+          "temporal_err": 3.6022
+        },
+        "alpha_0.5": {
+          "frames": 480,
+          "psnr": 30.839,
+          "ssim": 0.91,
+          "edge_ratio": 0.8697,
+          "temporal_err": 3.6154
+        },
+        "alpha_1.0": {
+          "frames": 480,
+          "psnr": 30.337,
+          "ssim": 0.9003,
+          "edge_ratio": 0.9055,
+          "temporal_err": 3.7598
+        }
+      }
+    }
+  },
+  "onnx": {
+    "recommended": {
+      "onnx_path": "e:\\ai-services\\fast_sr\\outputs\\onnx\\quicksrnet_zzz_1.5x_a0.3_fp32.onnx",
+      "onnx_size_kb": 203.4,
+      "aspect_checks": {
+        "16:9": {
+          "in_shape": [
+            1,
+            3,
+            720,
+            1280
+          ],
+          "out_shape": [
+            1,
+            3,
+            1080,
+            1920
+          ],
+          "max_abs_diff": 2.6e-06
+        },
+        "19.5:9": {
+          "in_shape": [
+            1,
+            3,
+            720,
+            1560
+          ],
+          "out_shape": [
+            1,
+            3,
+            1080,
+            2340
+          ],
+          "max_abs_diff": 2.3e-06
+        },
+        "20:9": {
+          "in_shape": [
+            1,
+            3,
+            720,
+            1600
+          ],
+          "out_shape": [
+            1,
+            3,
+            1080,
+            2400
+          ],
+          "max_abs_diff": 2.4e-06
+        },
+        "21:9": {
+          "in_shape": [
+            1,
+            3,
+            720,
+            1680
+          ],
+          "out_shape": [
+            1,
+            3,
+            1080,
+            2520
+          ],
+          "max_abs_diff": 2.4e-06
+        }
+      },
+      "rtx4070_fp16_720p_ms": 9.758
+    },
+    "pixel_anchor": {
+      "onnx_path": "e:\\ai-services\\fast_sr\\outputs\\onnx\\quicksrnet_zzz_1.5x_pixel_fp32.onnx",
+      "onnx_size_kb": 203.4,
+      "aspect_checks": {
+        "16:9": {
+          "in_shape": [
+            1,
+            3,
+            720,
+            1280
+          ],
+          "out_shape": [
+            1,
+            3,
+            1080,
+            1920
+          ],
+          "max_abs_diff": 2.5e-06
+        },
+        "19.5:9": {
+          "in_shape": [
+            1,
+            3,
+            720,
+            1560
+          ],
+          "out_shape": [
+            1,
+            3,
+            1080,
+            2340
+          ],
+          "max_abs_diff": 2.4e-06
+        },
+        "20:9": {
+          "in_shape": [
+            1,
+            3,
+            720,
+            1600
+          ],
+          "out_shape": [
+            1,
+            3,
+            1080,
+            2400
+          ],
+          "max_abs_diff": 2.1e-06
+        },
+        "21:9": {
+          "in_shape": [
+            1,
+            3,
+            720,
+            1680
+          ],
+          "out_shape": [
+            1,
+            3,
+            1080,
+            2520
+          ],
+          "max_abs_diff": 2.4e-06
+        }
+      },
+      "rtx4070_fp16_720p_ms": 9.883
+    }
+  },
+  "recommended_alpha": 0.3
+}

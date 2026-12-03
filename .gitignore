@@ -1,0 +1,12 @@
+# Python & virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+
+# Dataset & raw/encoded media (large binaries)
+data/
+outputs/eval/*.mp4
+outputs/eval/*.png
+
+# Redundant latest checkpoint (duplicate of final)
+outputs/stage1/theta_pixel_latest.pth
