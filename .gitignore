@@ -7,6 +7,7 @@ __pycache__/
 data/
 outputs/eval/*.mp4
 outputs/eval/*.png
+outputs/videos_by_model/
 
 # Redundant latest checkpoint (duplicate of final)
 outputs/stage1/theta_pixel_latest.pth

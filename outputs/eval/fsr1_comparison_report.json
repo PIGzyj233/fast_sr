@@ -1,0 +1,230 @@
+{
+  "test_night_street": {
+    "mid_crf25": {
+      "bicubic": {
+        "frames": 480,
+        "psnr": 30.734,
+        "ssim": 0.9095,
+        "edge_ratio": 0.8584,
+        "temporal_err": 3.582
+      },
+      "fsr1_stops0.2": {
+        "frames": 480,
+        "psnr": 30.537,
+        "ssim": 0.8933,
+        "edge_ratio": 0.9459,
+        "temporal_err": 3.897
+      },
+      "fsr1_stops0.2_denoise": {
+        "frames": 480,
+        "psnr": 30.676,
+        "ssim": 0.9,
+        "edge_ratio": 0.9069,
+        "temporal_err": 3.7653
+      },
+      "quicksrnet_a0.3": {
+        "frames": 480,
+        "psnr": 32.859,
+        "ssim": 0.9284,
+        "edge_ratio": 0.8701,
+        "temporal_err": 3.2223
+      },
+      "quicksrnet_a0.4": {
+        "frames": 480,
+        "psnr": 32.806,
+        "ssim": 0.9277,
+        "edge_ratio": 0.8743,
+        "temporal_err": 3.2377
+      }
+    },
+    "weak_crf30": {
+      "bicubic": {
+        "frames": 480,
+        "psnr": 29.317,
+        "ssim": 0.8794,
+        "edge_ratio": 0.8314,
+        "temporal_err": 4.3816
+      },
+      "fsr1_stops0.2": {
+        "frames": 480,
+        "psnr": 29.143,
+        "ssim": 0.8611,
+        "edge_ratio": 0.913,
+        "temporal_err": 4.6804
+      },
+      "fsr1_stops0.2_denoise": {
+        "frames": 480,
+        "psnr": 29.251,
+        "ssim": 0.8684,
+        "edge_ratio": 0.8761,
+        "temporal_err": 4.5598
+      },
+      "quicksrnet_a0.3": {
+        "frames": 480,
+        "psnr": 30.798,
+        "ssim": 0.9001,
+        "edge_ratio": 0.8359,
+        "temporal_err": 4.0371
+      },
+      "quicksrnet_a0.4": {
+        "frames": 480,
+        "psnr": 30.765,
+        "ssim": 0.8995,
+        "edge_ratio": 0.8398,
+        "temporal_err": 4.0504
+      }
+    }
+  },
+  "test_ui_char": {
+    "mid_crf25": {
+      "bicubic": {
+        "frames": 480,
+        "psnr": 30.743,
+        "ssim": 0.9092,
+        "edge_ratio": 0.8534,
+        "temporal_err": 1.7745
+      },
+      "fsr1_stops0.2": {
+        "frames": 480,
+        "psnr": 30.864,
+        "ssim": 0.9062,
+        "edge_ratio": 0.9477,
+        "temporal_err": 1.9472
+      },
+      "fsr1_stops0.2_denoise": {
+        "frames": 480,
+        "psnr": 31.013,
+        "ssim": 0.9107,
+        "edge_ratio": 0.9048,
+        "temporal_err": 1.857
+      },
+      "quicksrnet_a0.3": {
+        "frames": 480,
+        "psnr": 32.861,
+        "ssim": 0.9314,
+        "edge_ratio": 0.8909,
+        "temporal_err": 1.6138
+      },
+      "quicksrnet_a0.4": {
+        "frames": 480,
+        "psnr": 32.798,
+        "ssim": 0.9308,
+        "edge_ratio": 0.8944,
+        "temporal_err": 1.6218
+      }
+    },
+    "weak_crf30": {
+      "bicubic": {
+        "frames": 480,
+        "psnr": 29.497,
+        "ssim": 0.8742,
+        "edge_ratio": 0.8233,
+        "temporal_err": 2.1399
+      },
+      "fsr1_stops0.2": {
+        "frames": 480,
+        "psnr": 29.571,
+        "ssim": 0.8702,
+        "edge_ratio": 0.9093,
+        "temporal_err": 2.3218
+      },
+      "fsr1_stops0.2_denoise": {
+        "frames": 480,
+        "psnr": 29.684,
+        "ssim": 0.8747,
+        "edge_ratio": 0.87,
+        "temporal_err": 2.2348
+      },
+      "quicksrnet_a0.3": {
+        "frames": 480,
+        "psnr": 31.081,
+        "ssim": 0.9008,
+        "edge_ratio": 0.853,
+        "temporal_err": 1.9962
+      },
+      "quicksrnet_a0.4": {
+        "frames": 480,
+        "psnr": 31.038,
+        "ssim": 0.9003,
+        "edge_ratio": 0.8563,
+        "temporal_err": 2.0034
+      }
+    }
+  },
+  "test_combat": {
+    "mid_crf25": {
+      "bicubic": {
+        "frames": 480,
+        "psnr": 29.841,
+        "ssim": 0.9155,
+        "edge_ratio": 0.8702,
+        "temporal_err": 3.1758
+      },
+      "fsr1_stops0.2": {
+        "frames": 480,
+        "psnr": 29.903,
+        "ssim": 0.9039,
+        "edge_ratio": 0.9484,
+        "temporal_err": 3.4522
+      },
+      "fsr1_stops0.2_denoise": {
+        "frames": 480,
+        "psnr": 30.008,
+        "ssim": 0.9096,
+        "edge_ratio": 0.9132,
+        "temporal_err": 3.3316
+      },
+      "quicksrnet_a0.3": {
+        "frames": 480,
+        "psnr": 32.828,
+        "ssim": 0.9369,
+        "edge_ratio": 0.8893,
+        "temporal_err": 2.8654
+      },
+      "quicksrnet_a0.4": {
+        "frames": 480,
+        "psnr": 32.77,
+        "ssim": 0.9362,
+        "edge_ratio": 0.894,
+        "temporal_err": 2.8778
+      }
+    },
+    "weak_crf30": {
+      "bicubic": {
+        "frames": 480,
+        "psnr": 28.727,
+        "ssim": 0.8882,
+        "edge_ratio": 0.8475,
+        "temporal_err": 3.8944
+      },
+      "fsr1_stops0.2": {
+        "frames": 480,
+        "psnr": 28.748,
+        "ssim": 0.8741,
+        "edge_ratio": 0.9204,
+        "temporal_err": 4.1604
+      },
+      "fsr1_stops0.2_denoise": {
+        "frames": 480,
+        "psnr": 28.834,
+        "ssim": 0.8806,
+        "edge_ratio": 0.887,
+        "temporal_err": 4.05
+      },
+      "quicksrnet_a0.3": {
+        "frames": 480,
+        "psnr": 30.926,
+        "ssim": 0.9115,
+        "edge_ratio": 0.8598,
+        "temporal_err": 3.5917
+      },
+      "quicksrnet_a0.4": {
+        "frames": 480,
+        "psnr": 30.889,
+        "ssim": 0.9109,
+        "edge_ratio": 0.8642,
+        "temporal_err": 3.6022
+      }
+    }
+  }
+}
