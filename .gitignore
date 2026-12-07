@@ -11,6 +11,10 @@ outputs/videos_by_model/
 outputs_folded/eval/*.mp4
 outputs_folded/eval/*.png
 outputs_folded/videos_by_model/
+outputs_folded/quant/calib_*/
+outputs_folded/quant/*.png
+outputs_folded/quant/nnapi_bench
+outputs_folded/quant/bench_*.bin
 
 # Redundant latest checkpoint & training resume states / archives
 outputs/stage1/theta_pixel_latest.pth
